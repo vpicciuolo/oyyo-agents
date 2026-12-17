@@ -59,6 +59,10 @@ A simple request can use one assistant pass. A complex task can use planning, bo
 
 Agents do not gain new account access, file permissions or tool capabilities merely by being selected. Posting, browsing, code execution, media generation and document export require the corresponding available tool. A drafted plan is not evidence of a completed external action.
 
+### Roles and responsibility
+
+A researcher gathers information, a writer prepares a draft and a reviewer checks the result. The person responsible for the work decides whether it is ready to share. A specialist’s role describes its contribution. Access to organizational resources remains a separate decision.
+
 ## OYYO public catalogs
 
 | Repository | Discover |
